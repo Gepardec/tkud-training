@@ -2,10 +2,10 @@
 
 **Schwerpunkt:** Softwarearchitektur dokumentieren mit arc42  
 **Zielgruppe:** Softwareentwickler:innen und Softwarearchitekt:innen  
-**Dauer:** ein Trainingstag, angenommen 09:00–17:00 Uhr  
+**Dauer:** ein Trainingstag, 10:00–17:00 Uhr\
 **Arbeitsstil:** praxisnah, kurze Impulse, Gruppenübungen und gemeinsame Auswertung
 
-> **Arbeitsannahmen für diesen Entwurf:** Die Teilnehmenden bringen gemischte Vorkenntnisse zu Architektur und arc42 mit. Sie arbeiten in Kleingruppen mit Papier/Whiteboard oder einem Diagrammwerkzeug. Der Zeitplan enthält 90 Minuten Pausen inklusive Mittagspause und damit 6,5 Stunden Lernzeit. Zeiten und Übungsumfang sind leicht anpassbar.
+> **Arbeitsannahmen für diesen Entwurf:** Die Teilnehmenden bringen gemischte Vorkenntnisse zu Architektur und arc42 mit. Sie arbeiten in Kleingruppen mit Papier/Whiteboard oder einem Diagrammwerkzeug. Der Zeitplan enthält 90 Minuten Pausen inklusive Mittagspause und damit 5,5 Stunden Lernzeit.
 
 ## Lernziele
 
@@ -16,8 +16,8 @@ Am Ende des Tages können die Teilnehmenden:
 - Qualitätsziele konkretisieren und mit Architekturentscheidungen verbinden;
 - Kontext-, Baustein-, Laufzeit- und Deployment-Sichten auswählen und verständlich skizzieren;
 - eine Architekturentscheidung als ADR festhalten;
-- ein querschnittliches Konzept so dokumentieren, dass es im Team anwendbar ist;
-- Review, Pflege und Zuständigkeiten für Architekturdokumentation pragmatisch festlegen.
+- Zweck und Aufbau querschnittlicher Konzepte am Beispiel erläutern;
+- Review, Pflege und Zuständigkeiten für Architekturdokumentation gemeinsam klären.
 
 ## Durchgehender Übungsfall
 
@@ -41,23 +41,24 @@ Für Übungen dürfen Gruppen fehlende Details ergänzen. Sie schreiben Annahmen
 
 | Zeit | Thema | Methode / Ergebnis |
 |---|---|---|
-| 09:00–09:30 | Begrüßung, Erwartungen, Einstieg über neue Teammitglieder | Fragen sammeln; Lernziele und Arbeitsfall klären |
-| 09:30–10:15 | Warum Architekturdokumentation? | Kurzimpuls, Reflexion, Dokumentationsziele für den Fall |
-| 10:15–10:30 | Pause | |
-| 10:30–11:30 | Stakeholder, Informationsbedürfnisse, Qualitätsziele | Stakeholder-Mapping und Qualitätsszenario |
-| 11:30–12:30 | arc42-Struktur und angemessener Umfang | arc42-Zuordnung; individuelles Dokumentationsgerüst |
-| 12:30–13:15 | Mittagspause | |
-| 13:15–14:15 | Sichten, Notationen und Konsistenz | Kontext- und Laufzeitsicht skizzieren und reviewen |
-| 14:15–14:30 | Pause | |
-| 14:30–15:15 | Architekturentscheidungen und ADRs | ADR zu einer offenen Fallfrage |
-| 15:15–15:55 | Querschnittliche Konzepte | Konzeptseite mit Ablauf, Regeln und Beispiel |
+| 10:00–10:20 | Begrüßung, Erwartungen, Einstieg über neue Teammitglieder | Fragen sammeln; Lernziele und Arbeitsfall klären |
+| 10:20–10:50 | Warum Architekturdokumentation? | Kurzimpuls, Reflexion, Dokumentationsziele für den Fall |
+| 10:50–11:25 | Stakeholder und Informationsbedürfnisse | Einfluss-Interesse-Matrix und Auswahl eines Qualitätsanliegens |
+| 11:25–12:10 | Mittagspause | |
+| 12:10–12:45 | Qualitätsziele | Ein Stakeholder-Anliegen als überprüfbares Qualitätsziel formulieren |
+| 12:45–13:15 | arc42-Struktur und angemessener Umfang | arc42-Zuordnung; individuelles Dokumentationsgerüst |
+| 13:15–13:30 | Pause | |
+| 13:30–14:25 | Sichten, Notationen und Konsistenz | Kontextsicht skizzieren, Laufzeitbeispiel besprechen und Sichten abgleichen |
+| 14:25–14:40 | Pause | |
+| 14:40–15:20 | Architekturentscheidungen und ADRs | ADR zu einer offenen Fallfrage |
+| 15:20–15:55 | Querschnittliche Konzepte | Wiederholungsbeispiel mit ADR und Qualitätsziel verknüpfen |
 | 15:55–16:10 | Pause | |
-| 16:10–16:40 | Werkzeuge, Qualität, Reviews und Pflege | Review-Check und Pflegevereinbarung |
+| 16:10–16:40 | Werkzeuge, Qualität, Reviews und Pflege | Zuständigkeiten und Review-Auslöser besprechen |
 | 16:40–17:00 | Zusammenfassung und Transfer | Erkenntnisse und nächster Schritt |
 
 ## Ablauf im Detail
 
-### 09:00–09:30 — Begrüßung und Einstieg
+### 10:00–10:20 — Begrüßung und Einstieg
 
 **Ziele**
 
@@ -67,11 +68,11 @@ Für Übungen dürfen Gruppen fehlende Details ergänzen. Sie schreiben Annahmen
 
 **Ablauf**
 
-1. Begrüßung und Tagesziele (5 Min.).
-2. Erwartungsabfrage: „Welche Architekturfrage kostet euch im Projektalltag regelmäßig Zeit?“ (8 Min.).
-3. Impuls mit Stefan Zörners vier typischen Antworten neuer Teammitglieder: „Steht alles im Wiki“, „Wir gehen agil vor“, „Das war schon so, als ich neu war“ und „Das ist historisch gewachsen“ (5 Min.).
-4. Tandemgespräch: Welche Frage steckt hinter der unbefriedigenden Antwort? (7 Min.).
-5. Hogarama-inspirierter Übungsfall und Arbeitsmodus vorstellen (5 Min.).
+1. Begrüßung und Tagesziele (3 Min.).
+2. Einstieg: Welche Architekturfragen stellt ein neues Teammitglied? Erst allein überlegen, dann im Tandem besprechen (5 Min.).
+3. Impuls mit Stefan Zörners vier typischen Antworten neuer Teammitglieder: „Steht alles im Wiki“, „Wir gehen agil vor“, „Das war schon so, als ich neu war“ und „Das ist historisch gewachsen“ (3 Min.).
+4. Kurz im Plenum klären, welche Fragen offenbleiben und welche davon den Teilnehmenden im Projektalltag begegnen (5 Min.).
+5. Hogarama-inspirierten Übungsfall, Systemmodell und Arbeitsmodus vorstellen (4 Min.).
 
 **Moderationshinweise**
 
@@ -83,7 +84,7 @@ Für Übungen dürfen Gruppen fehlende Details ergänzen. Sie schreiben Annahmen
 
 Eine sichtbare Liste mit Architekturfragen und Erwartungen.
 
-### 09:30–10:15 — Motivation und Nutzen
+### 10:20–10:50 — Motivation und Nutzen
 
 **Kerninhalte**
 
@@ -91,7 +92,7 @@ Eine sichtbare Liste mit Architekturfragen und Erwartungen.
 - Dokumentation ist ein Kommunikationsmittel; Umfang und Detailgrad richten sich nach Fragen und Risiken.
 - Agilität und Dokumentation schließen einander nicht aus. Veraltete oder unnötig umfangreiche Dokumentation verfehlt ihren Zweck.
 
-**Übung: Gute Antwort statt Folklore (15 Min.)**
+**Übung: Gute Antwort statt Folklore (12 Min.)**
 
 Kleingruppen wählen eine Einstiegsfrage, zum Beispiel „Wie finde ich heraus, wann gegossen wird?“ oder „Warum wird eine Messung verworfen?“. Sie formulieren:
 
@@ -99,7 +100,7 @@ Kleingruppen wählen eine Einstiegsfrage, zum Beispiel „Wie finde ich heraus, 
 2. Welche Entscheidung oder Arbeit soll die Antwort ermöglichen?
 3. Welche Information wäre die kleinste hilfreiche Dokumentation?
 
-**Auswertung (10 Min.)**
+**Auswertung (5 Min.)**
 
 Gruppen vergleichen: Welche Antwort muss im Gespräch gegeben werden, welche lässt sich sinnvoll festhalten? Wo reicht Code nicht als alleinige Erklärung?
 
@@ -107,39 +108,47 @@ Gruppen vergleichen: Welche Antwort muss im Gespräch gegeben werden, welche lä
 
 Die Diskussion nicht auf „Dokumentation versus Code“ verengen. Herausarbeiten, dass Architekturinformationen unterschiedliche Formen haben können und gepflegt werden müssen.
 
-### 10:30–11:30 — Stakeholder und Qualitätsziele
+### 10:50–11:25 — Stakeholder und Informationsbedürfnisse
 
 **Kerninhalte**
 
 - Stakeholder haben unterschiedliche Anliegen: Betrieb, Entwicklung, Produktverantwortung, Sicherheit, Nutzer:innen.
-- arc42 beginnt mit Zielen und Anforderungen; Qualitätsziele sollen priorisiert und möglichst überprüfbar formuliert sein.
-- Q42 kann als Orientierung für Qualitätsmerkmale und Beispiele dienen. ISO/IEC 25010 ist ein Qualitätsmodell-Standard; Q42 ist keine ISO-Norm.
+- Die Einfluss-Interesse-Matrix hilft einzuschätzen, wie stark Stakeholder an einem Vorhaben interessiert sind und welche Entscheidungen sie beeinflussen können.
 
-**Übung 1: Stakeholder und Fragen (15 Min.)**
+**Übung 1: Stakeholder-Matrix (8 Min.)**
 
-Gruppen erstellen eine kleine Matrix für das Bewässerungssystem:
+Die Gruppen sammeln Stakeholder für das Bewässerungssystem. Sie halten je Rolle fest, was ihr wichtig ist und welche Entscheidungen sie beeinflussen kann. Dann ordnen sie die Rollen nach Stärke des Interesses und des Einflusses in die Vier-Felder-Matrix ein und begründen ihre Einschätzung in Stichworten.
 
-| Stakeholder | Frage / Anliegen | Welche Information hilft? |
-|---|---|---|
-| Pflanzenverantwortliche Person | Wird rechtzeitig und nicht zu viel gegossen? | Ablauf, Grenzwerte, Warnungen |
-| Entwicklungsteam | Wo ergänze ich eine neue Sensorart? | Bausteine, Schnittstellen, Konzepte |
-| Betrieb | Was passiert bei Netz- oder Geräteausfall? | Deployment, Laufzeit, Betriebsregeln |
+**Auswertung (5 Min.)**
 
-Diese Matrix ist ein Startpunkt; Gruppen dürfen Stakeholder ergänzen.
-
-**Übung 2: Qualitätsszenario (20 Min.)**
-
-Jede Gruppe wählt ein Anliegen und präzisiert Auslöser, Kontext, erwartete Reaktion und Messkriterium. Beispiel als Arbeitsentwurf: „Wenn der Sensor drei aufeinanderfolgende Messintervalle keine Daten liefert, wird keine automatische Bewässerung ausgelöst und eine Warnung innerhalb von fünf Minuten angezeigt.“ Die Gruppe prüft, welche Architekturentscheidungen dadurch beeinflusst werden.
-
-**Auswertung (10 Min.)**
-
-Vergleichen, welche Anforderungen bereits überprüfbar sind und welche Begriffe wie „schnell“, „sicher“ oder „zuverlässig“ noch konkretisiert werden müssen.
+Die Gruppen vergleichen ihre Einordnungen und wählen je ein Qualitätsanliegen aus, das sie nach der Mittagspause ausarbeiten.
 
 **Ergebnis**
 
-Stakeholder-Matrix und mindestens ein überprüfbares Qualitätsszenario pro Gruppe.
+Stakeholder-Matrix und ein ausgewähltes Qualitätsanliegen pro Gruppe.
 
-### 11:30–12:30 — arc42: Struktur und angemessener Umfang
+### 12:10–12:45 — Qualitätsziele
+
+**Kerninhalte**
+
+- arc42 beginnt mit Zielen und Anforderungen; Qualitätsziele sollen priorisiert und möglichst überprüfbar formuliert sein.
+- Q42 kann als Orientierung für Qualitätsmerkmale und Beispiele dienen. ISO/IEC 25010 ist ein Qualitätsmodell-Standard; Q42 ist keine ISO-Norm.
+
+**Einstieg in Qualitätsziele und Modelle (10 Min.)**
+
+**Übung 2: Qualitätsziel formulieren (20 Min.)**
+
+Jede Gruppe nimmt das vor der Mittagspause ausgewählte Qualitätsanliegen und formuliert daraus ein überprüfbares Qualitätsziel in einem Satz. Sie beschreibt, was das System leisten soll und woran erkennbar ist, dass das Ziel erreicht ist. Ergänzte Messwerte kennzeichnet die Gruppe als Annahmen.
+
+**Auswertung (5 Min.)**
+
+Die Gruppen lesen ihre Qualitätsziele vor und prüfen gemeinsam, ob klar ist, was erreicht werden soll und woran sie es erkennen.
+
+**Ergebnis**
+
+Ein überprüfbares Qualitätsziel pro Gruppe.
+
+### 12:45–13:15 — arc42: Struktur und angemessener Umfang
 
 **Kerninhalte**
 
@@ -158,13 +167,25 @@ arc42 stellt zwölf anpassbare Abschnitte bereit:
 11. Risiken und technische Schulden
 12. Glossar
 
-**Übung: Was gehört wohin? (20 Min.)**
+**Einstieg: arc42 und passender Umfang (5 Min.)**
 
-Moderation verteilt Karten mit Informationsstücken: Akteur und externe Systeme, Qualitätsziel, Technologiezwang, Modulverantwortung, Bewässerungsablauf, Hosting-Topologie, Wiederholungsregel, Entscheidung für/gegen einen Nachrichtentransport, bekanntes Ausfallrisiko und Fachbegriffe. Gruppen ordnen zu und markieren Mehrfachbezüge.
+Die zwölf Abschnitte als anpassbares Gerüst vorstellen und mit den Fragen „Was sollten wir festhalten?“ und „Wie kommunizieren wir es verständlich?“ verknüpfen.
 
-**Übung: Schlankes Inhaltsverzeichnis (15 Min.)**
+**Übung: Was gehört wohin? (15 Min.)**
 
-Gruppen entscheiden, welche Abschnitte für die konkrete Fallfrage zuerst ausgearbeitet werden sollten und welche zunächst nur einen Verweis oder „nicht relevant“ enthalten. Begründung mit Stakeholder-Bedarf und Risiko.
+Die Gruppen ordnen die fünf Beispiele auf der Übungsfolie den arc42-Abschnitten zu und markieren mögliche Querverweise. Bei unterschiedlichen Zuordnungen begründen sie, wo sie die Information pflegen würden.
+
+**Lösung besprechen (3 Min.)**
+
+An den Beispielen Ablageort und Querverweise begründen.
+
+**Übung: Schlankes Inhaltsverzeichnis (5 Min.)**
+
+Der Betrieb fragt: „Was passiert, wenn keine aktuellen Messwerte verfügbar sind?“ Die Gruppen priorisieren drei arc42-Abschnitte und notieren je Abschnitt, welche Information sie dort festhalten würden und wie sie dem Betrieb hilft. Sie nennen einen Abschnitt, den sie vorerst offenlassen.
+
+**Pragmatischen Kern vorstellen (2 Min.)**
+
+Die sechs empfohlenen Abschnitte benennen und daran erinnern, dass weitere Prioritäten von Fragen und Risiken abhängen.
 
 **Moderationshinweise**
 
@@ -176,7 +197,7 @@ Gruppen entscheiden, welche Abschnitte für die konkrete Fallfrage zuerst ausgea
 
 Ein zugeschnittenes arc42-Inhaltsverzeichnis mit einer priorisierten Ausarbeitungsreihenfolge.
 
-### 13:15–14:15 — Sichten und Notationen
+### 13:30–14:25 — Sichten und Notationen
 
 **Kerninhalte**
 
@@ -185,22 +206,17 @@ Ein zugeschnittenes arc42-Inhaltsverzeichnis mit einer priorisierten Ausarbeitun
 - C4, UML und BPMN sind mögliche Notationen für unterschiedliche Zwecke. Verständlichkeit und konsistente Bedeutung sind wichtiger als möglichst viele Symbole.
 - Level of Detail richtet sich nach Kommunikationsziel und Änderungsrisiko.
 
-**Übung 1: Kontext (15 Min.)**
+**Übung 1: Kontext (10 Min.)**
 
 Gruppen skizzieren Systemgrenze, Nutzer:in, Sensor, Pumpensteuerung und mögliche externe Dienste. Sie benennen Beziehungen mit Protokollen nur dann, wenn sie diese als Annahme markieren.
 
-**Übung 2: Laufzeit (15 Min.)**
+**Beispiel: Laufzeitsicht**
 
-Eine Gruppe modelliert den Ablauf „Messwert führt zu Bewässerung“, eine zweite „Sensor liefert keine Daten“. Beide nutzen dieselben Begriffe und prüfen, ob die Laufzeitsicht zur Kontextsicht passt.
+Die Moderation zeigt zwei Ablaufdiagramme zur Laufzeitsicht: „Messwert führt zur Bewässerung“ und „Drei Messintervalle ohne Messwert“.
 
-**Peer-Review (10 Min.)**
+**Gemeinsamer Abgleich im Plenum (10 Min.)**
 
-Eine andere Gruppe beantwortet anhand der Skizzen:
-
-- Was ist innerhalb und außerhalb des Systems?
-- Welche Komponente entscheidet über das Gießen?
-- Was passiert bei fehlenden Messdaten?
-- Welche Annahme ist unklar?
+Die Teilnehmenden beantworten gemeinsam die Frage „Passen Kontext- und Laufzeitsicht zusammen?“. Sie vergleichen die Systemgrenze, die Beteiligten und den Informationsaustausch in den gezeigten Diagrammen.
 
 **Moderationshinweise**
 
@@ -210,9 +226,9 @@ Eine andere Gruppe beantwortet anhand der Skizzen:
 
 **Ergebnis**
 
-Kontextbild, Laufzeitablauf und mindestens eine Verbesserung aus dem Peer-Review.
+Kontextskizzen aus der Gruppenarbeit und ein gemeinsamer Abgleich der Kontext- und Laufzeitsicht.
 
-### 14:30–15:15 — Architekturentscheidungen dokumentieren
+### 14:40–15:20 — Architekturentscheidungen dokumentieren
 
 **Kerninhalte**
 
@@ -220,19 +236,19 @@ Kontextbild, Laufzeitablauf und mindestens eine Verbesserung aus dem Peer-Review
 - Eine Entscheidung sollte auf relevante Qualitätsziele und Risiken verweisen.
 - Ein ADR dokumentiert den damaligen Entscheidungsstand; es ist bei neuen Erkenntnissen erneut zu prüfen.
 
-**Übung: ADR in 20 Minuten**
+**Übung: ADR schreiben (10 Min.)**
 
-Jede Gruppe wählt eine offene Frage, zum Beispiel:
+Jede Person wählt eine offene Frage, zum Beispiel:
 
 - Soll die Bewässerungsentscheidung bei Netzausfall lokal oder zentral getroffen werden?
 - Wie werden Befehle gegen doppelte Ausführung geschützt?
 - Wie wird eine neue Sensorart integriert?
 
-Die Gruppe schreibt einen kurzen ADR-Entwurf mit Titel, Status, Kontext, Entscheidung, betrachteten Alternativen, Konsequenzen sowie Links zu Qualitätszielen und Risiken.
+Jede Person schreibt einen kurzen ADR-Entwurf mit Titel, Status, Kontext, Entscheidung, betrachteten Alternativen, Konsequenzen sowie Bezügen zu Qualitätszielen und Risiken.
 
-**Review (10 Min.)**
+**Austausch zu zweit (10 Min.)**
 
-Eine andere Gruppe prüft, ob sie die Entscheidung ohne Rückfragen nachvollziehen kann und welche Konsequenzen noch fehlen.
+Die Teilnehmenden lesen zu zweit ihre ADRs und prüfen, ob sie die jeweilige Entscheidung nachvollziehen können und welche Konsequenzen noch fehlen.
 
 **Moderationshinweis**
 
@@ -242,7 +258,7 @@ Technische Debatten nicht lösen müssen. Lernziel ist die nachvollziehbare Begr
 
 Ein kurzer, überprüfbarer ADR-Entwurf.
 
-### 15:15–15:55 — Querschnittliche Konzepte
+### 15:20–15:55 — Querschnittliche Konzepte
 
 **Kerninhalte**
 
@@ -250,19 +266,13 @@ Ein kurzer, überprüfbarer ADR-Entwurf.
 - Gute Konzepte zeigen Regeln und deren Anwendung: Struktur, Ablauf, Beispiele und Grenzen.
 - Ein Konzept soll Wiederverwendung unterstützen und trotzdem konkrete Architekturbezüge nennen.
 
-**Übung: Ein Konzept verständlich machen (20 Min.)**
+**Gemeinsame Beispielbesprechung (15 Min.)**
 
-Gruppen wählen ein Thema, zum Beispiel „Umgang mit veralteten Sensordaten“ oder „Logging und Korrelation eines Bewässerungsvorgangs“. Sie erstellen eine Konzeptseite mit:
+An der Wiederholungsregel nachvollziehen, wie ein querschnittliches Konzept dieselbe Regel in mehreren Bausteinen beschreibt. Das Beispiel mit dem zuvor erstellten ADR und dem Qualitätsziel „Überbewässerung vermeiden“ verbinden.
 
-1. Zweck und betroffenen Bausteinen;
-2. Regeln oder Ablauf;
-3. einem konkreten Beispiel;
-4. Fehlerfall oder Ausnahme;
-5. Bezug zu einem Qualitätsziel oder ADR.
+**Transfer ins Plenum (20 Min.)**
 
-**Kurzgalerie und Feedback (10 Min.)**
-
-Teilnehmende gehen die Ergebnisse durch und hinterlassen je einen Hinweis: „Damit kann ich arbeiten, weil …“ oder „Mir fehlt noch …“.
+Diskutiert, welche weiteren Regeln im Bewässerungsfall mehrere Bausteine betreffen könnten, etwa Fehlerbehandlung, Logging oder Sicherheit. Klärt, woran ein Konzept erkennbar wäre, das ein Team tatsächlich anwenden kann.
 
 ### 16:10–16:40 — Toolchain, Qualität, Reviews und Pflege
 
@@ -274,24 +284,15 @@ Teilnehmende gehen die Ergebnisse durch und hinterlassen je einen Hinweis: „Da
 - CI/CD kann Links, Format, Diagrammquellen oder generierte Artefakte prüfen. Automatisierung ersetzt keine fachliche Review.
 - Es gibt eine Quelle pro Information und eine benannte Pflegeverantwortung. Code ist für viele Architekturgründe nicht automatisch die einzige Quelle der Wahrheit.
 
-**Übung: Doku-Review und Pflegevereinbarung (15 Min.)**
+**Gemeinsame Besprechung**
 
-Gruppen tauschen ihre Fallartefakte und nutzen die Kriterien: Angemessenheit, Aktualität, Verständlichkeit, Konsistenz, Auffindbarkeit. Danach vereinbaren sie:
-
-- Wer ändert die Doku, wenn Architektur oder Anforderungen sich ändern?
-- Bei welchem Ereignis ist ein Review fällig?
-- Was kann die Pipeline automatisch prüfen?
-- Wo liegt die maßgebliche Version?
+Diskutiert, wie die Kriterien Angemessenheit, Aktualität, Verständlichkeit, Konsistenz und Auffindbarkeit im Arbeitsalltag berücksichtigt werden. Klärt dabei, wer Änderungen einpflegt, wann ein Review fällig ist, was die Pipeline prüfen kann und wo die maßgebliche Version liegt.
 
 **Moderationshinweise**
 
 - Tooldiskussionen nicht als Produktauswahl-Wettbewerb führen.
 - Für den fiktiven Fall reicht eine einfache Toolchain-Skizze.
 - Pflege als Teil der Änderung besprechen: Architekturänderung und Dokumentationsänderung gehören in denselben Arbeitsfluss.
-
-**Ergebnis**
-
-Review-Checkliste und knappe Teamvereinbarung zur Pflege.
 
 ### 16:40–17:00 — Zusammenfassung und Transfer
 
@@ -310,7 +311,7 @@ Jede Person geht mit einem umsetzbaren nächsten Schritt und einer kleinen Auswa
 
 - Präsentation `slides.md` und Anzeige/Beamer.
 - Whiteboard oder Flipchart, Haftnotizen und Stifte; alternativ ein gemeinsames digitales Board.
-- Ausgedruckte oder digitale Arbeitsblätter: Stakeholder-Matrix, Qualitätsszenario, arc42-Karten, ADR-Vorlage, Konzeptseite, Review-Check.
+- Ausgedruckte oder digitale Arbeitsblätter: Stakeholder-Matrix, Qualitätsziel und ADR-Vorlage.
 - Optional: Laptops und ein Diagrammwerkzeug. Keine spezielle Laufzeitumgebung oder echte Hogarama-Installation ist erforderlich.
 
 ## Vorbereitungscheck für Trainer:innen
@@ -319,15 +320,19 @@ Jede Person geht mit einem umsetzbaren nächsten Schritt und einer kleinen Auswa
 - Gruppengröße prüfen und Teams von drei bis fünf Personen planen.
 - Whiteboard-Flächen/Arbeitsblätter vorbereiten.
 - Fiktive Fallannahmen sichtbar bereithalten; ergänzte Annahmen markieren lassen.
-- Ein eigenes Beispiel für ein knappes Qualitätsszenario und ADR als Moderationshilfe vorbereiten.
+- Ein Beispiel für ein knappes Qualitätsziel und ein ADR als Moderationshilfe vorbereiten.
 - Falls Live-Tooling geplant ist, Diagrammwerkzeug und Projektion vorher prüfen; Tooling ist für die Lernziele nicht zwingend.
 
 ## Quellen und fachliche Einordnung
 
-- Stefan Zörner: *Software-Architekturen dokumentieren und kommunizieren*, Kapitel 1.1.2, Leseprobe: <https://api.pageplace.de/preview/DT0400.9783446472464_A42831971/preview-9783446472464_A42831971.pdf>
+- Stefan Zörner: *Softwarearchitekturen dokumentieren und kommunizieren*, 3., überarbeitete und erweiterte Auflage, Hanser 2022, Kapitel 1.1.2, Leseprobe: <https://api.pageplace.de/preview/DT0400.9783446472464_A42831971/preview-9783446472464_A42831971.pdf>
 - arc42-Übersicht mit den zwölf Abschnitten: <https://arc42.org/overview/>
 - arc42 Dokumentation: <https://docs.arc42.org/>
 - Q42 Qualitätsmodell: <https://quality.arc42.org/articles/arc42-quality-model>
+- Q42 Operational constraint: <https://quality.arc42.org/qualities/operational-constraint>
+- Q42 ISO 25010:2023 mit Detailgrafik: <https://quality.arc42.org/articles/iso-25010-update-2023>
+- ISO/IEC 25010:2023: <https://www.iso.org/standard/78176.html>
+- Scottish Government, Influence and Interest Matrix: <https://www.gov.scot/publications/project-initiation-business-cases-handbook/pages/6/>
 - ISO/IEC/IEEE 42010:2022: <https://www.iso.org/standard/74393.html>
 - Gepardec-Beitrag zu Hogarama als Inspiration für den Pflanzenbewässerungsfall: <https://www.gepardec.com/blog/hogarama/>
 
