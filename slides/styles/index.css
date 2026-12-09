@@ -1,0 +1,12 @@
+.centered-diagram {
+  position: fixed;
+  inset: 0 var(--gepardec-margin-x);
+  display: grid;
+  align-items: center;
+  pointer-events: none;
+}
+
+.centered-diagram .mermaid {
+  display: flex;
+  justify-content: center;
+}
