@@ -562,6 +562,8 @@ class: gepardec-text-sm
 <!--
 Zeitanker: ca. 13:08 Uhr.
 Übung 5 Minuten. Erwartbar: Kontext (Systemgrenze), Laufzeit (Fehlerpfad), Querschnittskonzept (Datenalter und Fehlerbehandlung), Qualitätsanforderungen, gegebenenfalls ADR oder Risiken. Mehrere Priorisierungen sind plausibel.
+
+mehr Zeit
 -->
 
 ---
